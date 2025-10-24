@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+metrics-backend/node_modules/
+metrics-front/node_modules/
+
+# Environment files
+.env
+metrics-backend/.env
+metrics-front/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Databases or credentials
+*.db
+credentials.db
+Team.db
+
+# Build output
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE and VS Code settings
+.vscode/
